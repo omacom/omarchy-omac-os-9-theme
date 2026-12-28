@@ -71,6 +71,39 @@ buttons = [
   { action = "maximize", size = 13, image = "titlebar/zoom.svg", image_inactive = "titlebar/zoom-inactive.svg", image_hover = "titlebar/zoom-hover.svg" },
 ]
 
+[bar]
+position = "top"
+background = "opaque"
+left = [{ id = "omarchy.menu-bar", app = "end" }]
+right = [
+  "omarchy.indicators",
+  "omarchy.tray",
+  "omarchy.camera",
+  "omarchy.keyboard-layout",
+  "omarchy.system-update",
+  "omarchy.agents",
+  "omarchy.bluetooth",
+  "omarchy.audio",
+  "omarchy.network",
+  "omarchy.power",
+  { id = "omarchy.clock", format = "h:mm AP", format_alt = "d MMMM yyyy" },
+  { id = "omarchy.active-window", min_width = 130, max_width = 130 },
+]
+
+[dock]
+visibility = "off"
+
+[desktop]
+side = "right"
+icons = [
+  { id = "disk", label = "Omac HD" },
+  "home",
+  { id = "documents", label = "Unsaved" },
+  { id = "browser", label = "56k" },
+  { id = "terminal", label = "What's This?" },
+  { id = "trash", label = "Eject?" },
+]
+
 [shell.bar]
 icon_file = "omac-os-9-icons.ttf"
 icon_size = 14
