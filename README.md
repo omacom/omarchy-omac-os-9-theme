@@ -1,5 +1,7 @@
 # Omac OS 9
 
+**Omac OS 9 now ships with Omarchy.** Pick it under _Vintage Machines_ in the theme picker. This repo is archived, and changes happen in [omacom/omarchy](https://github.com/omacom/omarchy/tree/quattro/themes).
+
 Platinum, and only mildly explosive.
 
 ![The desktop](preview.png)
